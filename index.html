@@ -1,15 +1,496 @@
-<!DOCTYPE html>
-<html lang="ru">
+<!doctype html>
+<html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Мой сайт</title>
-  <style>
-    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgii Balatckii - Freelance Senior Fullstack Engineer</title>
+<meta name="description" content="Freelance Senior Fullstack Engineer aus Hamburg: Webanwendungen mit Java, Spring Boot, Angular und React. Über 9 Jahre Erfahrung, auch im regulierten Bankenumfeld.">
+<link rel="canonical" href="https://gbalatckii.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://gbalatckii.github.io/">
+<meta property="og:title" content="Georgii Balatckii - Freelance Senior Fullstack Engineer">
+<meta property="og:description" content="Freelance Senior Fullstack Engineer aus Hamburg: Webanwendungen mit Java, Spring Boot, Angular und React. Über 9 Jahre Erfahrung, auch im regulierten Bankenumfeld.">
+<meta name="theme-color" content="#030A14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-display:swap;font-weight:300 700;src:url(fonts/space-grotesk-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-display:swap;font-weight:300 700;src:url(fonts/space-grotesk-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+html,body{scrollbar-width:none}html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}body{margin:0}a{color:#fff;text-decoration:none}a:hover{color:#A8D8FF}.window{--h:172px}.refs{flex:0 1 400px}@media (max-width:1000px){.refs{flex:1 1 100%}}@media (min-width:620px) and (max-width:1000px){.window{--h:148px}}@media (max-width:480px){.window{--h:196px}}.nlinks{display:flex}.nsmall{display:none}@media (max-width:700px){.nlinks{display:none}.nsmall{display:flex}}.nmenu summary::-webkit-details-marker{display:none}@media (max-width:379px){.window{--h:242px}}.msg{position:absolute;left:28px;right:28px;top:24px;transform:translate(110%,0);opacity:0}.svc{transition:opacity .3s ease,transform .3s ease}@media (hover:hover){.svcs:has(.svc:hover) .svc:not(:hover){opacity:.4}.svc:hover{transform:translateY(-4px)}}@media (prefers-reduced-motion: reduce){.svc{transition:none}}.pwrap{container-type:inline-size}.prow{display:flex;flex-direction:column;gap:20px}.proj{box-sizing:border-box;position:relative;overflow:hidden}.pin{box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:28px}.shut .pin{display:none}.pside{box-sizing:border-box;width:100%;min-height:72px;padding:0 32px;border:0;background:none;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;cursor:pointer}.open .pside{display:none}.pside:focus-visible{outline:2px solid #8CCBFF;outline-offset:-6px;border-radius:24px}@media (min-width:1100px){.prow{flex-direction:row}.proj{flex:0 0 96px;min-width:0;transition:flex-grow .5s cubic-bezier(.3,.7,.2,1)}.proj.open{flex-grow:1}.pin,.shut .pin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);column-gap:44px;height:100%;grid-template-rows:1fr auto;width:calc(100cqw - 234px)}.ptech{grid-column:1 / -1}.pin{transition:opacity .35s ease .2s}.shut .pin{opacity:0;visibility:hidden;transition:opacity .15s ease,visibility 0s .15s}.pside{position:absolute;inset:0;padding:32px 0;writing-mode:vertical-rl;white-space:nowrap}}@media (prefers-reduced-motion: reduce){.proj,.pin,.shut .pin{transition:none}}.trow{display:flex;flex-direction:column;gap:14px;padding:20px 0}@media (min-width:900px){.trow{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:baseline;gap:32px}}.about{background:linear-gradient(180deg,#030A14 0px,#0A1C35 110px)}.aphoto{background:radial-gradient(closest-side,rgba(46,111,168,.6),rgba(46,111,168,0))}@media (min-width:1200px){.about{background:radial-gradient(ellipse 44% 46% at 76% 51%,rgba(46,111,168,.55),rgba(46,111,168,0) 100%),linear-gradient(180deg,#030A14 0px,#0A1C35 110px)}.aphoto{background:none}}.about{display:flex;flex-direction:column;gap:32px;padding:96px 6% 0;overflow:hidden}.aphoto{display:block;width:100%;max-width:420px;height:auto;align-self:center}@media (min-width:1001px){.about{flex-direction:row;align-items:flex-start;justify-content:space-between;gap:48px}.atext{flex:1 1 0;min-width:0;padding-bottom:96px}.aphoto{flex:0 0 auto;width:min(42%,560px);max-width:none;align-self:flex-start;margin-top:calc(59px - min(42%,560px)*.0586)}}.ctiles{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}@media (min-width:900px){.ctiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}.ctile{transition:transform .25s ease}.ctile:hover{transform:translateY(-4px)}.ctile:focus-visible{outline:2px solid #FFFFFF;outline-offset:4px}@media (prefers-reduced-motion: reduce){.ctile{transition:none}.ctile:hover{transform:none}}@media (max-width:1280px){.brk{display:none}}@media (max-width:1000px){.wide{max-width:none!important}.svc{flex-basis:100%!important;min-height:0!important}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#030A14}
+a:focus-visible,button:focus-visible{outline:2px solid #8CCBFF;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.legal{box-sizing:border-box;width:min(760px,calc(100vw - 48px));max-width:none;max-height:min(84vh,900px);margin:auto;padding:0;border:1px solid rgba(140,203,255,.25);border-radius:24px;background:#0A1C35;color:#D5E4F3;font:400 16px/1.65 Inter,sans-serif;overflow:auto;overscroll-behavior:contain;color-scheme:dark;scrollbar-width:thin;scrollbar-color:rgba(140,203,255,.35) transparent}
+.legal::backdrop{background:rgba(0,5,14,.78)}
+.legal header{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px 18px 32px;background:#0A1C35;border-bottom:1px solid rgba(255,255,255,.14)}
+.legal h2{margin:0;font:700 26px/1.25 'Space Grotesk',sans-serif;color:#fff}
+.legal h3{margin:28px 0 6px;font:700 18px/1.35 'Space Grotesk',sans-serif;color:#fff}
+.legal p{margin:0 0 12px}
+.legal ul{margin:0 0 12px;padding-left:20px}
+.legal .ltext{padding:24px 32px 32px;overflow-wrap:anywhere}
+.legal .ltext>h3:first-child{margin-top:0}
+.legal .ltext a{color:#8CCBFF;text-decoration:underline;text-underline-offset:3px}
+.legal .lclose{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);color:#fff}
+.legal .lclose:hover{background:rgba(255,255,255,.16)}
+html:not(.js) .legal:target{display:block;position:fixed;inset:0;z-index:10}
+@media (max-width:640px){.legal{width:100vw;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}.legal header{padding:12px 12px 12px 24px}.legal .ltext{padding:20px 24px 40px}}
+</style>
+<noscript><style>.window{height:auto!important;padding:24px 28px}.msg{position:static!important;transform:none!important;opacity:1!important;margin-bottom:16px!important}</style></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Georgii Balatckii","jobTitle":"Freelance Senior Fullstack Engineer","url":"https://gbalatckii.github.io/","email":"mailto:gbalatckii@gmail.com","telephone":"+4917657909254","address":{"@type":"PostalAddress","addressLocality":"Hamburg","addressCountry":"DE"},"sameAs":["https://www.linkedin.com/in/georgii-balatckii"],"knowsLanguage":["de","en","ru"],"knowsAbout":["Java","Spring Boot","Angular","React","TypeScript","PostgreSQL","Docker","Kubernetes","CI/CD","Agentic Engineering"]}</script>
 </head>
 <body>
-  <h1>Привет!</h1>
-  <p>Это мой первый сайт на GitHub.</p>
+<div style="background: #030A14">
+<div style="min-height: 810px; box-sizing: border-box; position: relative; overflow: hidden; background: linear-gradient(135deg, #000000 0%, #030A14 30%, #0B2A4A 58%, #2E6FA8 80%, #8CCBFF 100%); color: #FFFFFF; font-family: Inter, sans-serif; display: flex; flex-direction: column; padding: 28px 6% 40px">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px); background-size: 64px 64px"></div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 140px; pointer-events: none; background: linear-gradient(180deg, rgba(3,10,20,0) 0%, rgba(3,10,20,0.2) 25%, rgba(3,10,20,0.55) 50%, rgba(3,10,20,0.86) 74%, #030A14 94%)"></div>
+<nav style="position: relative; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 16px; padding: 10px 12px 10px 24px; border: 1px solid rgba(255,255,255,0.14); border-radius: 100px; background: rgba(0,0,0,0.35)">
+<span class="nlinks" style="align-items: center; gap: 28px; font-size: 15px; font-weight: 500"><a href="#leistungen" style="padding: 12px 0">Leistungen</a><a href="#projekte" style="padding: 12px 0">Projekte</a><a href="#technologien" style="padding: 12px 0">Technologien</a><a href="#ueber-mich" style="padding: 12px 0">Über mich</a><a href="#kontakt" style="background: #FFFFFF; color: #000000; padding: 13px 22px; border-radius: 100px; font-weight: 600">Kontakt</a></span>
+<div class="nsmall" style="width: 100%; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 500">
+<details class="nmenu"><summary style="display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; list-style: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menü</summary>
+<div style="position: absolute; left: 0; right: 0; top: calc(100% + 8px); box-sizing: border-box; padding: 10px 24px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.25); background: #06182E; box-shadow: 0 20px 40px rgba(0,5,14,0.6); display: flex; flex-direction: column"><a href="#leistungen" style="padding: 14px 0; font-size: 17px">Leistungen</a><a href="#projekte" style="padding: 14px 0; font-size: 17px">Projekte</a><a href="#technologien" style="padding: 14px 0; font-size: 17px">Technologien</a><a href="#ueber-mich" style="padding: 14px 0; font-size: 17px">Über mich</a></div></details>
+<a href="#kontakt" style="background: #FFFFFF; color: #000000; padding: 13px 22px; border-radius: 100px; font-weight: 600">Kontakt</a>
+</div>
+</nav>
+<div style="position: relative; flex-grow: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 56px; padding: 48px 0">
+<div class="wide" style="flex: 1 1 320px; max-width: 760px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 9px 16px; border-radius: 100px; border: 1px solid rgba(140,203,255,0.4); font-size: 14px; font-weight: 500; color: #CBE7FF"><span style="width: 8px; height: 8px; border-radius: 50%; background: #8CCBFF; box-shadow: 0 0 12px #8CCBFF"></span>Freelance Senior Fullstack Engineer</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(58px, 21vw, 82px); line-height: 1.02; letter-spacing: -0.035em">Georgii<br>Balatckii</h1>
+<p class="wide" style="margin: 0; max-width: 520px; font-size: 20px; line-height: 1.6; color: #D5E4F3">Über 9 Jahre Erfahrung in der Entwicklung komplexer Webanwendungen sowie im regulierten Bankenumfeld (DORA, MaRisk, EBA) und in der Teamleitung.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#kontakt" style="display: flex; align-items: center; gap: 12px; background: #8CCBFF; color: #00101F; font-weight: 600; padding: 17px 28px; border-radius: 14px">Projekt anfragen<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a href="https://www.linkedin.com/in/georgii-balatckii" target="_blank" rel="noopener" style="border: 1px solid rgba(255,255,255,0.3); font-weight: 600; padding: 16px 28px; border-radius: 14px">LinkedIn</a>
+<a href="Lebenslauf_Georgii_Balatckii.pdf" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 12px; border: 1px solid rgba(255,255,255,0.3); font-weight: 600; padding: 16px 28px; border-radius: 14px">Lebenslauf<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; font-weight: 500; color: #CBE7FF"><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Java</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Spring Boot</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Angular</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">React</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">TypeScript</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">AI-assisted Engineering</span><span class="brk" aria-hidden="true" style="flex-basis: 100%; height: 0; margin-top: -10px"></span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Docker</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Kubernetes</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Cloud</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">CI/CD</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Testing</span><span style="padding: 7px 14px; border-radius: 8px; background: rgba(255,255,255,0.08)">Scrum</span></div>
+</div>
+<div class="refs" style="min-width: 280px; display: flex; flex-direction: column; gap: 18px">
+<div class="window" role="region" aria-label="Referenzen" style="position: relative; box-sizing: border-box; height: calc((var(--h) + 16px) * var(--n, 3) + 32px); margin: -24px -28px; overflow: hidden">
+<figure class="msg" style="margin: 0; box-sizing: border-box; height: var(--h); padding: 22px 30px; border-radius: 36px 36px 2px 36px; background: #FFFFFF; color: #06182E; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: 0 6px 16px rgba(0,10,25,0.18)"><blockquote style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 17px; line-height: 1.4">„Herr Balatckii [...] arbeitet schnell, produktiv und effizient. [...] Die Zusammenarbeit war stets sehr professionell.“</blockquote><figcaption style="font-size: 13px; line-height: 1.45; color: #40556E">Projektmanager, iteratec GmbH</figcaption></figure>
+<figure class="msg" style="margin: 0; box-sizing: border-box; height: var(--h); padding: 22px 30px; border-radius: 36px 36px 2px 36px; background: #FFFFFF; color: #06182E; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: 0 6px 16px rgba(0,10,25,0.18)"><blockquote style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 17px; line-height: 1.4">„Herr Balatckii verfügt über ein hervorragendes und auch in Randbereichen sehr tiefgehendes Fachwissen [...]“</blockquote><figcaption style="font-size: 13px; line-height: 1.45; color: #40556E">Competence Center Leiter, adesso SE</figcaption></figure>
+<figure class="msg" style="margin: 0; box-sizing: border-box; height: var(--h); padding: 22px 30px; border-radius: 36px 36px 2px 36px; background: #FFFFFF; color: #06182E; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: 0 6px 16px rgba(0,10,25,0.18)"><blockquote style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 17px; line-height: 1.4">„Die Beachtung von Clean-Code-Prinzipien und eine sehr gute Testabdeckung sind Ausdruck seines hohen Qualitätsbewusstseins.“</blockquote><figcaption style="font-size: 13px; line-height: 1.45; color: #40556E">Mitglied der Geschäftsleitung, iteratec GmbH</figcaption></figure>
+</div>
+</div>
+</div>
+</div>
+<section id="leistungen" style="position: relative; margin-top: -3px; box-sizing: border-box; padding: 96px 6%; background: #030A14; color: #FFFFFF; font-family: Inter, sans-serif; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; letter-spacing: -0.03em">Leistungen</h2>
+<div class="svcs" style="display: flex; flex-wrap: wrap; gap: 20px">
+<article class="svc" style="flex: 1 1 calc(50% - 10px); min-width: 280px; box-sizing: border-box; min-height: 230px; padding: 32px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: rgba(255,255,255,0.05); display: flex; flex-direction: column; gap: 16px">
+<span aria-hidden="true" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #8CCBFF">01</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Entwicklung</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3D6EA">Prototypen und neue Anwendungen von Grund auf oder Weiterentwicklung laufender Projekte mit Spring Boot, Angular und React.</p>
+</article>
+<article class="svc" style="flex: 1 1 calc(50% - 10px); min-width: 280px; box-sizing: border-box; min-height: 230px; padding: 32px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: rgba(255,255,255,0.05); display: flex; flex-direction: column; gap: 16px">
+<span aria-hidden="true" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #8CCBFF">02</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">KI im Entwicklungsteam</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3D6EA">Integration agentengetriebener Workflows, Anbindung externer Tools über das Model Context Protocol (MCP) und projektspezifische KI-Konfiguration mit Claude Code und Skills sowie KI-Code-Reviews als Ergänzung zum menschlichen Review.</p>
+</article>
+<article class="svc" style="flex: 1 1 calc(33.333% - 14px); min-width: 260px; box-sizing: border-box; min-height: 230px; padding: 32px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: rgba(255,255,255,0.05); display: flex; flex-direction: column; gap: 16px">
+<span aria-hidden="true" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #8CCBFF">03</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Modernisierung</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3D6EA">Ablösung von Legacy-Systemen und Migration auf einen modernen Stack, Schritt für Schritt.</p>
+</article>
+<article class="svc" style="flex: 1 1 calc(33.333% - 14px); min-width: 260px; box-sizing: border-box; min-height: 230px; padding: 32px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: rgba(255,255,255,0.05); display: flex; flex-direction: column; gap: 16px">
+<span aria-hidden="true" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #8CCBFF">04</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Tech Lead</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3D6EA">Softwarearchitektur, Code Reviews, Release-Planung und Mentoring für Ihr Team.</p>
+</article>
+<article class="svc" style="flex: 1 1 calc(33.333% - 14px); min-width: 260px; box-sizing: border-box; min-height: 230px; padding: 32px; border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: rgba(255,255,255,0.05); display: flex; flex-direction: column; gap: 16px">
+<span aria-hidden="true" style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #8CCBFF">05</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Qualität &amp; Testing</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C3D6EA">Teststrategie und automatisierte Unit-, Integrations- und E2E-Tests.</p>
+</article>
+</div>
+</section>
+<section id="projekte" style="box-sizing: border-box; padding: 96px 6%; background: linear-gradient(180deg, #030A14 0px, #0A1C35 110px); color: #FFFFFF; font-family: Inter, sans-serif; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; letter-spacing: -0.03em">Projekte</h2></div>
+<div class="pwrap">
+<div class="prow">
+<article class="proj open" style="border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: linear-gradient(160deg, rgba(46,111,168,0.28), rgba(255,255,255,0.03))">
+<button class="pside" type="button" aria-label="Projekt öffnen: Auslagerungsmanagement für Banken" style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 500; color: #CBE7FF"><span>Auslagerungsmanagement für Banken</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8CCBFF" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+<div class="pin">
+<div class="pmain" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #C3D6EA">RegTech · Banken</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">SaaS-Webanwendung für das Auslagerungs&shy;management von Banken gemäß DORA, MaRisk und EBA-Leitlinien</h3></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Aufgabe</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D5E4F3">Zentrale Verwaltung von Auslagerungen, Risikobewertung, Freigabe-Workflows, Monitoring-Berichte und Export des Auslagerungsregisters.</p></div>
+</div>
+<div class="pmore" style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Mein Beitrag</h4>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55; color: #D5E4F3">
+<li>Einstieg als dritter Entwickler in der Startup-Phase; maßgebliche Mitgestaltung des Produkts bis zum Ausbau auf 6 Bankkunden und ein Team von 12 Entwicklern</li>
+<li>Fachliche Führung eines 6-köpfigen Entwicklungsteams, inkl. Mentoring und fachlicher Weiterentwicklung der Teammitglieder</li>
+<li>Verantwortung für Release-Planung und <span style="white-space: nowrap">-Durchführung</span></li>
+<li>Strategische Abstimmung mit dem CEO zu Produkt-Roadmap und technischer Ausrichtung</li>
+<li>Mitgestaltung der Softwarearchitektur sowie Konzeption und Umsetzung von Frontend- und Backend-Lösungen</li>
+<li>Aufbau der Teststrategie und Einführung automatisierter Unit-, Integrations- und E2E-Tests</li>
+<li>Technischer Ansprechpartner für Bankkunden bei der Analyse und Lösung von Produktionsproblemen</li>
+</ul></div>
+<div class="ptech" style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Technologien</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #CBE7FF">
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Java</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Spring Boot</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Spring MVC</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Hibernate</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Lombok</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">MapStruct</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Maven</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Angular</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">TypeScript</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">RxJS</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Tailwind CSS</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">PostgreSQL</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Oracle</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">REST</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">WebSocket</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">RabbitMQ</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Docker</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Open Telekom Cloud</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">CI/CD</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">JUnit</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Mockito</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Jest</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Vitest</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Jasmine</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Playwright</li>
+</ul></div>
+</div>
+</article>
+<article class="proj shut" style="border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: linear-gradient(160deg, rgba(46,111,168,0.28), rgba(255,255,255,0.03))">
+<button class="pside" type="button" aria-label="Projekt öffnen: Zentrale Kanzleiplattform" style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 500; color: #CBE7FF"><span>Zentrale Kanzleiplattform</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8CCBFF" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+<div class="pin">
+<div class="pmain" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #C3D6EA">Steuerberatung</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Kundenprojekt bei einer Steuerberatungs&shy;gruppe (über 10.000 Mitarbeitende)</h3></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Aufgabe</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D5E4F3">Konsolidierung zahlreicher Legacy-Einzelanwendungen in eine zentrale Webanwendung zur Optimierung der Kanzleiprozesse hinsichtlich Zeit, Qualität und Kosten.</p></div>
+</div>
+<div class="pmore" style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Mein Beitrag</h4>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55; color: #D5E4F3">
+<li>Frontend-Lead: Konzeption und Umsetzung einer Microfrontend-Architektur mit React und Direflow</li>
+<li>Konzeption und Entwicklung von Backend-Services mit Java und Spring Boot (REST, GraphQL, SOAP)</li>
+<li>Entwicklung eines Microsoft Word Add-ins zur Integration in die Arbeitsabläufe der Kanzleien</li>
+<li>Planung und Umsetzung der Testautomatisierung</li>
+<li>Mitgestaltung der Softwarearchitektur bei der Ablösung von Legacy-Systemen</li>
+<li>Durchführung von Präsentationen und Q&amp;A-Sessions für Fachexperten und Pilotkanzleien auf Englisch</li>
+</ul></div>
+<div class="ptech" style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Technologien</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #CBE7FF">
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Java</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Spring Boot</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Hibernate</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Maven</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">React</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">TypeScript</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Microfrontends (Direflow)</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Office Add-ins</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">PostgreSQL</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">REST</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">GraphQL</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">SOAP</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Docker</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Kubernetes</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">CI/CD</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">JUnit</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Mockito</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Jest</li>
+</ul></div>
+</div>
+</article>
+<article class="proj shut" style="border-radius: 24px; border: 1px solid rgba(140,203,255,0.22); background: linear-gradient(160deg, rgba(46,111,168,0.28), rgba(255,255,255,0.03))">
+<button class="pside" type="button" aria-label="Projekt öffnen: Digitale Kundenakte" style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 500; color: #CBE7FF"><span>Digitale Kundenakte</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8CCBFF" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+<div class="pin">
+<div class="pmain" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; color: #C3D6EA">Urheberrecht · Non-Profit</span><h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 25px; line-height: 1.25">Kundenprojekt im Bereich Urheberrechts&shy;verwertung (Non-Profit-Sektor)</h3></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Aufgabe</h4><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D5E4F3">Entwicklung eines neuen Dokumentenmanagementsystems (DMS) für die papierlose Kundenaktenverwaltung unter Einhaltung gesetzlicher Aufbewahrungspflichten.</p></div>
+</div>
+<div class="pmore" style="display: flex; flex-direction: column; gap: 6px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Mein Beitrag</h4>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55; color: #D5E4F3">
+<li>Alleinverantwortung für die Frontend-Entwicklung mit Angular</li>
+<li>Konzeption und Entwicklung von Backend-Services mit Java und Spring Boot</li>
+<li>Arbeit mit dem ECM-System enaio sowie Integration über REST-Schnittstellen</li>
+<li>Planung und Umsetzung der Testautomatisierung</li>
+<li>Präsentation der Anwendung gegenüber Stakeholdern</li>
+<li>Durchführung von Anwendertests mit Sachbearbeitenden und Einarbeitung des Feedbacks</li>
+</ul></div>
+<div class="ptech" style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 20px; display: flex; flex-direction: column; gap: 12px"><h4 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Technologien</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #CBE7FF">
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Java</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Spring Boot</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Maven</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Angular</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">TypeScript</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">RxJS</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">enaio (ECM/DMS)</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">REST</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Jenkins</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">CI/CD</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Git</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">JUnit</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Mockito</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Jest</li>
+<li style="padding: 6px 12px; border-radius: 8px; background: rgba(255,255,255,0.08)">Cypress</li>
+</ul></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="technologien" style="box-sizing: border-box; padding: 96px 6%; background: linear-gradient(180deg, #0A1C35 0px, #030A14 110px); color: #FFFFFF; font-family: Inter, sans-serif; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(38px, 10vw, 52px); letter-spacing: -0.03em">Technologien</h2>
+<div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Backend</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Java (17–26)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Spring Boot</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Spring MVC</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Spring Data JPA</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Hibernate</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">REST</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">SOAP</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">GraphQL</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">WebSocket</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">RabbitMQ</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Microservices</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Maven</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Liquibase</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Lombok</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">MapStruct</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Frontend</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Angular</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">React</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">TypeScript</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">JavaScript</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">RxJS</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Angular Signals</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">NgRx</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">PrimeNG</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Angular Material</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Tailwind CSS</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Storybook</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Microfrontends</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Datenbanken &amp; Security</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">PostgreSQL</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Oracle</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">MySQL</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Spring Security</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">OAuth2</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Keycloak</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">DevOps &amp; Cloud</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Docker</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Kubernetes</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Open Telekom Cloud (OTC)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">CI/CD</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">GitHub Actions</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Jenkins</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Git</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Testing &amp; Qualität</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">JUnit</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Mockito</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Jest</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Vitest</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Jasmine</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Cypress</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Playwright</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">SonarQube</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Architektur &amp; Integration</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Domain-Driven Design (DDD)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Test-Driven Development (TDD)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Code Reviews</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Pair Programming</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Swagger / OpenAPI</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">enaio (ECM/DMS)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Microsoft Office Add-ins</li>
+</ul>
+</div>
+<div class="trow" style="border-top: 1px solid rgba(255,255,255,0.12)">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.3; font-weight: 500">Methoden &amp; KI</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px; font-size: 16px; font-weight: 500; color: #D5E4F3">
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Claude</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Agentic Engineering</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Scrum</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Model Context Protocol (MCP)</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Projektspezifische KI-Konfiguration</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Kanban</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Jira</li>
+<li style="padding: 10px 18px; border-radius: 10px; background: rgba(140,203,255,0.1); border: 1px solid rgba(140,203,255,0.2)">Confluence</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="ueber-mich" class="about" style="box-sizing: border-box; color: #FFFFFF; font-family: Inter, sans-serif">
+<div class="atext" style="display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(38px, 10vw, 52px); letter-spacing: -0.03em">Über mich</h2>
+<div class="wide" style="display: flex; flex-direction: column; gap: 16px; max-width: 620px">
+<p style="margin: 0; font-size: 20px; line-height: 1.6">Ich bin Georgii, Senior Fullstack Engineer aus Hamburg. Seit über 9 Jahren entwickle ich komplexe Webanwendungen, zuletzt als Tech Lead im regulierten Bankenumfeld.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #C3D6EA"><strong style="font-weight: 600; color: #FFFFFF">Zuverlässigkeit auf allen Ebenen:</strong> im Verständnis des Business Value, in der direkten Zusammenarbeit mit Kunden, in der Planung und Einhaltung von Fristen, in der Lieferung von sauberem, umfassend getestetem Code, in selbstständiger, eigenverantwortlicher Arbeitsweise sowie in der schnellen Einarbeitung in neue Technologien und Fachthemen.</p>
+</div>
+<div class="wide" style="display: flex; flex-wrap: wrap; gap: 24px 48px; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 28px; max-width: 680px">
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Sprachen</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D5E4F3">Deutsch (C2)<br>Englisch (B2)<br>Russisch (Muttersprache)</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 13px; font-weight: 600; color: #8CCBFF">Ausbildung</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #D5E4F3">Bachelor of Engineering, Technische Informatik<br>Hochschule Augsburg</p></div>
+</div>
+</div>
+<img class="aphoto" src="portrait.webp" width="853" height="986" loading="lazy" alt="Porträt von Georgii Balatckii in weißem Poloshirt">
+</section>
+<section id="kontakt" style="box-sizing: border-box; padding: 96px 6% 28px; background: linear-gradient(180deg, #0A1C35 0px, #030A14 110px); color: #FFFFFF; font-family: Inter, sans-serif; display: flex; flex-direction: column; gap: 88px">
+<div style="display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(38px, 10vw, 52px); letter-spacing: -0.03em">Kontakt</h2>
+<p class="wide" style="margin: 0; max-width: 600px; font-size: 20px; line-height: 1.6; color: #D5E4F3">Sie planen ein Projekt oder suchen Verstärkung für Ihr Team? Schreiben Sie mir oder rufen Sie mich an.</p>
+</div>
+<div class="ctiles">
+<a class="ctile" href="mailto:gbalatckii@gmail.com?subject=Projektanfrage" style="box-sizing: border-box; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 26px 24px; border-radius: 20px; border: 1px solid #8CCBFF; background: #8CCBFF; color: #00101F">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00101F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; line-height: 1.25; font-weight: 700">E-Mail schreiben</span><span style="font-size: 16px; line-height: 1.4; color: #0B2A4A; overflow-wrap: anywhere">gbalatckii@gmail.com</span></span>
+</a>
+<a class="ctile" href="tel:+4917657909254" style="box-sizing: border-box; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 26px 24px; border-radius: 20px; border: 1px solid rgba(140,203,255,0.25); background: rgba(140,203,255,0.08); color: #FFFFFF">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8CCBFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 4h3.6l1.7 4.4-2.2 1.5a12 12 0 0 0 6 6l1.5-2.2 4.4 1.7V19a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; line-height: 1.25; font-weight: 700">Anrufen</span><span style="font-size: 16px; line-height: 1.4; color: #C3D6EA; overflow-wrap: anywhere">+49 176 57909254</span></span>
+</a>
+<a class="ctile" href="https://www.linkedin.com/in/georgii-balatckii" target="_blank" rel="noopener" style="box-sizing: border-box; min-width: 0; display: flex; align-items: center; gap: 18px; padding: 26px 24px; border-radius: 20px; border: 1px solid rgba(140,203,255,0.25); background: rgba(140,203,255,0.08); color: #FFFFFF">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8CCBFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>
+<span style="min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; line-height: 1.25; font-weight: 700">LinkedIn</span><span style="font-size: 16px; line-height: 1.4; color: #C3D6EA; overflow-wrap: anywhere">Profil ansehen</span></span>
+</a>
+</div>
+</div>
+<footer style="border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; font-size: 15px; color: #C3D6EA">
+<span>© 2026 Georgii Balatckii</span>
+<span style="display: flex; gap: 28px"><a href="#impressum" style="padding: 12px 0">Impressum</a><a href="#datenschutz" style="padding: 12px 0">Datenschutz</a></span>
+</footer>
+</section>
+</div>
+<dialog class="legal" id="impressum" aria-labelledby="impressum-titel">
+<header><h2 id="impressum-titel">Impressum</h2><a class="lclose" href="#kontakt" aria-label="Schließen"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></a></header>
+<div class="ltext">
+<h3>Angaben gemäß § 5 DDG</h3>
+<p>Georgii Balatckii<br>Köhnestraße 7<br>20539 Hamburg<br>Deutschland</p>
+<h3>Kontakt</h3>
+<p>Telefon: <a href="tel:+4917657909254">+49 176 57909254</a><br>E-Mail: <a href="mailto:gbalatckii@gmail.com">gbalatckii@gmail.com</a></p>
+<!-- USt-IdNr.: Sobald vorhanden, Nummer eintragen und diese Zeile sowie die letzte Zeile des Blocks (die Kommentarzeichen) entfernen.
+<h3>Umsatzsteuer-Identifikationsnummer</h3>
+<p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE000000000</p>
+-->
+</div>
+</dialog>
+<dialog class="legal" id="datenschutz" aria-labelledby="datenschutz-titel">
+<header><h2 id="datenschutz-titel">Datenschutzerklärung</h2><a class="lclose" href="#kontakt" aria-label="Schließen"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></a></header>
+<div class="ltext">
+<h3>1. Verantwortlicher</h3>
+<p>Georgii Balatckii<br>Köhnestraße 7<br>20539 Hamburg</p>
+<p>Telefon: <a href="tel:+4917657909254">+49 176 57909254</a><br>E-Mail: <a href="mailto:gbalatckii@gmail.com">gbalatckii@gmail.com</a></p>
+<h3>2. Aufruf der Website (Hosting)</h3>
+<p>Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA (für Europa: GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande). Beim Aufruf der Website protokolliert und speichert GitHub die IP-Adresse der Besucher aus Sicherheitsgründen. Ich selbst habe keinen Zugriff auf diese Protokolle.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in der sicheren und zuverlässigen Bereitstellung dieser Website.</p>
+<p>Dabei können Daten in die USA übermittelt werden. GitHub ist nach eigenen Angaben nach dem EU-U.S. Data Privacy Framework zertifiziert und stützt Übermittlungen außerdem auf Standardvertragsklauseln der Europäischen Kommission. Informationen zur Speicherdauer und weitere Details stehen in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+<h3>3. Kontaktaufnahme per E-Mail oder Telefon</h3>
+<p>Wenn Sie mir schreiben oder mich anrufen, verarbeite ich Ihre Angaben (zum Beispiel Name, E-Mail-Adresse, Telefonnummer und Inhalt der Anfrage), um Ihre Anfrage zu bearbeiten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag oder dessen Anbahnung geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes Interesse liegt in der Beantwortung der Anfrage.</p>
+<p>Für E-Mails nutze ich Gmail, einen Dienst der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei können Daten auch in die USA übermittelt werden.</p>
+<p>Ich lösche Ihre Angaben, sobald sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+<h3>4. Cookies, Analyse und Schriftarten</h3>
+<p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Dienste. Schriftarten und Bilder werden zusammen mit der Website ausgeliefert und nicht von anderen Anbietern nachgeladen.</p>
+<h3>5. Link zu LinkedIn</h3>
+<p>Die Website enthält einen einfachen Link zu meinem LinkedIn-Profil. Erst wenn Sie ihn anklicken, werden Daten an LinkedIn übermittelt. Dann gilt die Datenschutzerklärung von LinkedIn.</p>
+<h3>6. Ihre Rechte</h3>
+<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).</p>
+<p><strong>Widerspruchsrecht:</strong> Soweit ich Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeite, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO). Eine Nachricht an die oben genannten Kontaktdaten genügt.</p>
+<p>Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei: Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg, <a href="https://www.datenschutz-hamburg.de" target="_blank" rel="noopener">www.datenschutz-hamburg.de</a>.</p>
+<p>Stand: Dezember 2026</p>
+</div>
+</dialog>
+<script>
+(function () {
+  // Projekte: Klick öffnet eine Karte und schließt die anderen
+  var cards = [].slice.call(document.querySelectorAll('.proj'));
+  cards.forEach(function (card) {
+    card.querySelector('.pside').addEventListener('click', function () {
+      cards.forEach(function (c) { c.classList.toggle('open', c === card); c.classList.toggle('shut', c !== card); });
+      var h = card.querySelector('h3'); h.tabIndex = -1; h.focus({ preventScroll: true });
+    });
+  });
+
+  // Impressum und Datenschutz: Dialog mit eigener Adresse (#impressum, #datenschutz)
+  if (!window.HTMLDialogElement) return;
+  document.documentElement.classList.add('js');
+  var dialogs = [].slice.call(document.querySelectorAll('dialog.legal'));
+  function sync() {
+    dialogs.forEach(function (d) {
+      if ('#' + d.id === location.hash) { if (!d.open) { d.showModal(); d.scrollTop = 0; } }
+      else if (d.open) d.close();
+    });
+  }
+  document.querySelectorAll('a[href="#impressum"], a[href="#datenschutz"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); history.pushState(null, '', a.getAttribute('href')); sync(); });
+  });
+  dialogs.forEach(function (d) {
+    d.querySelector('.lclose').addEventListener('click', function (e) { e.preventDefault(); d.close(); });
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    d.addEventListener('close', function () { if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search); });
+  });
+  window.addEventListener('popstate', sync);
+  window.addEventListener('hashchange', sync);
+  sync();
+})();
+
+// Referenzen: laufen im Kreis, egal wie viele es sind. Neue einfach als <figure class="msg"> ergänzen.
+function carousel(root) {
+const STEP = 2000, FIRST = 1000, MAX = 3;
+const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+let list = [], active = [], next = 0, hover = false, late = 0;
+const put = (el, slot, x, opacity, ms) => {
+el.style.transition = ms ? 'transform ' + ms + 'ms cubic-bezier(.2,.8,.3,1), opacity ' + ms + 'ms ease' : 'none';
+el.style.transform = 'translate(' + x + ', calc((var(--h) + 16px) * ' + slot + '))';
+el.style.opacity = opacity;
+};
+const tick = () => {
+const now = [...root.querySelectorAll('.msg')];
+const n = now.length, max = Math.min(MAX, n);
+if (!n) return;
+if (n !== list.length || now.some((el, i) => el !== list[i])) {
+clearTimeout(late); list = now; active = []; next = 0;
+root.style.setProperty('--n', max);
+list.forEach((el) => put(el, max - 1, '110%', 0, 0));
+}
+if (calm.matches) { active = list.slice(0, max); next = max; active.forEach((el, i) => put(el, i, '0', 1, 0)); return; }
+if (hover || document.hidden || (n === 1 && active.length)) return;
+const out = active.length === max ? active.shift() : null;
+if (out) put(out, -0.4, '0', 0, 380);
+active.forEach((el, i) => put(el, max - 1 - active.length + i, '0', 1, 500));
+const el = list[next % n]; next += 1; active.push(el);
+const enter = () => { put(el, max - 1, '110%', 0, 0); void el.offsetWidth; put(el, max - 1, '0', 1, 500); };
+if (el === out) late = setTimeout(enter, 400); else enter();
+};
+const over = () => { hover = true; }, leave = () => { hover = false; };
+root.addEventListener('mouseenter', over); root.addEventListener('mouseleave', leave);
+let timer = setTimeout(function run() { tick(); timer = setTimeout(run, STEP); }, calm.matches ? 0 : FIRST);
+return () => { clearTimeout(timer); clearTimeout(late); root.removeEventListener('mouseenter', over); root.removeEventListener('mouseleave', leave); };
+}
+carousel(document.querySelector('.window'));
+
+// Menü auf dem Handy: nach Klick, Klick daneben oder Esc schließen
+var menu = document.querySelector('.nmenu');
+document.addEventListener('click', function (e) { if (menu.open && (e.target.closest('.nmenu a') || !menu.contains(e.target))) menu.open = false; });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+</script>
 </body>
 </html>
